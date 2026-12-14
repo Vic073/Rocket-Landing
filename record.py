@@ -2,7 +2,7 @@ import gymnasium as gym
 from gymnasium.wrappers import RecordVideo
 from stable_baselines3 import PPO
 
-model = PPO.load("ppo_fixed_seed2")
+model = PPO.load("ppo_baseline") #edit model name
 
 env = gym.make("LunarLander-v3", render_mode="rgb_array")
 env = RecordVideo(

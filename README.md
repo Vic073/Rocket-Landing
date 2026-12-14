@@ -39,7 +39,7 @@ Settings used: `weight = 10.0`, `fee = 0.05`.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # on Windows: .venv\Scripts\activate
+source .venv/Scripts/activate        # on mac/linux: .venv\bin\activate
 pip install -r requirements.txt
 
 python random_agent.py                  # watch a random agent crash
